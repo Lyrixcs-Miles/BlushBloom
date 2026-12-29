@@ -415,7 +415,7 @@ export default function App() {
         <section id="more-colors" className="product-related"><div className="section-heading"><p className="product-eyebrow">MEET THE REST OF THE COLLECTION</p><h2>Find your <span>color crush.</span></h2></div><div className="related-grid">
           {IMAGES.filter(item => item.name !== product.name).map(item => <a className="related-card" key={item.name} href={`#/products/${productSlug(item)}`} onClick={() => document.querySelector('.product-page')?.scrollTo({ top: 0 })}><div style={{ background: item.panel }}><img src={item.src} alt={`${item.name} accessorized tumbler`} /><span><MoveUpRight size={22} /></span></div><h3>{item.name}</h3><p>The complete accessory look</p></a>)}
         </div></section>
-        <footer className="product-footer"><a href="#/" className="product-brand">Blush&Bloom</a><span>Everyday essentials. A little more personality.</span><a href="#/">Back to collection <ArrowRight size={16} /></a></footer>
+        <footer className="product-footer"><a href="#/" className="product-brand">Blush&Bloom</a><span>Everyday essentials. A little more personality.</span><a href="#/">Back to collection <ArrowRight size={16} /></a><small className="site-credit">Website by <a href="https://github.com/Lyrixcs-Miles" target="_blank" rel="noopener">Lyrixcs Miles</a> &amp; <a href="https://azhyre.co.za" target="_blank" rel="noopener">AZHYRE</a>. <a href="https://portfolio.azhyre.co.za" target="_blank" rel="noopener">Want a website like this?</a></small></footer>
       </main>
     );
   }

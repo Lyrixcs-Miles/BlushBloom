@@ -130,3 +130,8 @@ Deploy the generated `dist/` directory to a static host. Hash product routes wor
 Commit source files, product images, documentation, and the npm lockfile. Dependencies, production output, coverage files, logs, and environment files are ignored by Git.
 
 Preserve existing license notices when editing source files. `src/App.tsx` contains an Apache-2.0 SPDX notice; no standalone repository-wide `LICENSE` file is currently included.
+
+## Website credit
+
+The footer names who made the website: "Lyrixcs Miles" (GitHub), "AZHYRE" (azhyre.co.za) and "Want a website like this?"
+(portfolio.azhyre.co.za). It is `.site-credit` in the footer in `src/App.tsx`. Added 29 December 2026.
